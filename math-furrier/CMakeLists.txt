@@ -7,11 +7,9 @@ add_executable(math-furrier
         main.cpp
         furrier.cpp
         furrier.h
-        Approximated.cpp
-        Approximated.h
         global.h
         global.cpp
-        mathplotlib/matplotlibcpp.h
+        matplotlib/matplotlibcpp.h
         Plotter.h)
 
 find_package(Python3 REQUIRED COMPONENTS Development)

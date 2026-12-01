@@ -1,6 +1,6 @@
 #pragma once
 #define WITHOUT_NUMPY
-#include "mathplotlib/matplotlibcpp.h"
+#include "matplotlib/matplotlibcpp.h"
 #include <vector>
 #include <map>
 #include <string>

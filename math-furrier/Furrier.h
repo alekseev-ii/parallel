@@ -5,8 +5,6 @@
 #include <functional>
 #include <vector>
 
-#include "Approximated.h"
-
 class Furrier
 {
   public:
