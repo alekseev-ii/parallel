@@ -13,7 +13,8 @@ class Furrier
     using Func = std::function< long double(long double) >;
     Furrier(Func  function, long double a, long double b, size_t threads);
 
-    Approximated count(size_t harmonics);
+    void count(size_t harmonics);
+    long double approximated(long double x, size_t harmonics) const;
 
   private:
     size_t threads_;
