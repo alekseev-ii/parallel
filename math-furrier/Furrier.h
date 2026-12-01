@@ -5,15 +5,15 @@
 #include <functional>
 #include <vector>
 
-#include "Approxed.h"
+#include "Approximated.h"
 
 class Furrier
 {
   public:
     using Func = std::function< long double(long double) >;
-    Furrier(Func  function, double a, double b, size_t threads);
+    Furrier(Func  function, long double a, long double b, size_t threads);
 
-    Approxed count(size_t harmonics);
+    Approximated count(size_t harmonics);
 
   private:
     size_t threads_;

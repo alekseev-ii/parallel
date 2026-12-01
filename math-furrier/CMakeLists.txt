@@ -7,6 +7,8 @@ add_executable(math-furrier
         main.cpp
         furrier.cpp
         furrier.h
-        Approxed.cpp
-        Approxed.h
-        constants.h)
+        Approximated.cpp
+        Approximated.h
+        global.h
+        global.h
+        global.cpp)
